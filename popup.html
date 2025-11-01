@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: Arial;
+    }
+    button {
+      width: 100%;
+      padding: 15px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+    }
+    #startBtn {
+      background: #4CAF50;
+      color: white;
+    }
+    #stopBtn {
+      background: #f44336;
+      color: white;
+      display: none;
+    }
+    #status {
+      margin-top: 15px;
+      padding: 10px;
+      background: #f0f0f0;
+      border-radius: 5px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h2>🎤 Voice Commands</h2>
+  
+  <button id="startBtn">▶️ Start Listening</button>
+  <button id="stopBtn">⏹️ Stop Listening</button>
+  
+  <div id="status">Click to start</div>
+  
+  <div style="margin-top: 20px; font-size: 12px;">
+    <strong>Wake Words:</strong><br>
+    • "hey assistant"<br>
+    • "hey browser"<br>
+    • "ok browser"<br><br>
+    
+    <strong>Commands:</strong><br>
+    • "scroll down/up"<br>
+    • "go back"<br>
+    • "refresh page"<br>
+    • "new tab"<br>
+    • "close tab"<br>
+    • "scroll to top/bottom"<br>
+    • "open [w3 school]" (e.g., "w3 school")<br>
+
+    • "search for [latest news]" (e.g., "latest news")<br>
+    • "what's the time"<br>
+    • "mute tab"/"unmute tab"<br>
+    • "play video"/"pause video"<br>
+    • "increase volume"/"decrease volume"<br>
+    • "zoom in"/"zoom out"<br>
+    • "go to [example.com]" (e.g., "example.com")<br>
+    • "switch tab"<br>
+    • "close window"<br>
+    • "minimize window"<br>
+    • "maximize window"<br>
+    • "open history"<br>
+    • "open downloads"<br>
+    • "open bookmarks"<br>
+      
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
